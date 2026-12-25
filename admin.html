@@ -1,0 +1,25 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PRISMATEK Cortes e Design</title>
+<meta name="claude:search" content="Portfólio e catálogo da PRISMATEK Cortes e Design. O visitante filtra produtos, vê detalhes, fotos e vídeos e pede orçamento. Há um painel para a empresa cadastrar produtos e categorias, em preto e vermelho.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="w"><a class="brand" href="/"><img src="logo.jpg" alt=""><span>PRISMATEK<small>CORTES E DESIGN</small></span></a>
+<button id="logout" hidden>Sair</button></div></header><main class="w"><form id="login" class="box" style="max-width:360px;margin:48px auto"><h2>Acesso do administrador</h2><label>E-mail<input id="email" type="email" required></label><label>Senha<input id="pass" type="password" required></label><p><button class="pri">Entrar</button></p><p id="lmsg" role="status"></p></form><div id="admin" hidden>
+ <h1 style="margin-top:28px">Configurações do administrador</h1><p class="mut">Gerencie produtos, categorias, imagens e contatos.</p>
+ <div class="row" id="tabs"><button data-t="prod">Produtos</button><button data-t="cats">Categorias</button><button data-t="conf">Contatos</button></div>
+ <div id="prod"><div class="box row" style="justify-content:space-between"><input id="aq" type="search" placeholder="Buscar produto…" aria-label="Buscar produto"><button class="pri" id="new">+ Novo produto</button></div><div class="g" id="list"></div></div>
+ <div id="cats" class="cols"><form class="box" id="catform"><h2>+ Adicionar nova categoria</h2><label>Nome da categoria<input id="newcat" required placeholder="Ex.: Chaveiros"></label><label>Breve descrição (opcional)<textarea id="newdesc" rows="3"></textarea></label><p><button class="pri" style="width:100%">✓ Criar categoria</button></p></form><div><h2 id="cattitle" style="margin-top:16px"></h2><div id="catlist"></div></div></div>
+ <div id="conf" class="box f"><label>WhatsApp (país, DDD e número)<input id="phone" placeholder="5527999999999"></label><label>Usuário do Instagram<input id="insta" placeholder="prismatek"></label><button class="pri" id="saveconf">Salvar contatos</button></div>
+ <form id="form" class="box" hidden><h2 id="ftitle"></h2><div class="two">
+  <div><div class="f"><label>Código<input name="cod" type="number" min="1" required></label><label>Nome<input name="nome" required></label><label>Categoria<select name="cat" required></select></label>
+   <label class="full">Descrição<textarea name="desc" rows="3"></textarea></label><label>Altura (cm)<input name="alt" type="number" step="any"></label><label>Largura (cm)<input name="larg" type="number" step="any"></label><label>Espessura (mm)<input name="esp" type="number" step="any"></label><label>Tempo de máquina (min)<input name="tempo" type="number"></label><label>Orçamento base (R$)<input name="preco" type="number" step="0.01"></label><label>Materiais (com vírgula)<input name="mat"></label>
+   <label class="full">Outros detalhes (um por linha, Nome: valor)<textarea name="extra" rows="2"></textarea></label></div>
+   <h3>Campos visíveis ao público</h3><div class="f" id="vis"></div></div>
+  <div><label>Inserir fotos e vídeos (até 32 MB cada)<input id="files" type="file" accept="image/*,video/*" multiple></label><div class="row" id="thumbs" style="margin:12px 0"></div>
+   <div id="adj" class="box" hidden><h3>Ajuste da foto</h3><div class="ph" id="prev" style="max-width:280px;margin:auto"></div>
+   <label>Zoom<input type="range" data-k="z" min="1" max="3" step="0.05"></label><label>Posição horizontal<input type="range" data-k="x" min="-50" max="50"></label><label>Posição vertical<input type="range" data-k="y" min="-50" max="50"></label>
+   <div class="row"><button type="button" id="rot">Girar 90°</button><button type="button" id="cover">Usar como capa</button><button type="button" id="rm">Remover</button></div></div></div>
+ </div><div class="row" style="justify-content:flex-end"><button type="button" id="cancel">Descartar</button><button class="pri" id="save">Salvar produto</button></div></form>
+ <p id="msg" role="status"></p>
+</div></main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script src="config.js"></script><script src="store.js"></script><script src="app.js"></script><script src="admin.js"></script></body></html>

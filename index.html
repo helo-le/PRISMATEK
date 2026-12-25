@@ -1,0 +1,19 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PRISMATEK Cortes e Design</title>
+<meta name="claude:search" content="Portfólio e catálogo da PRISMATEK Cortes e Design. O visitante filtra produtos, vê detalhes, fotos e vídeos e pede orçamento. Há um painel para a empresa cadastrar produtos e categorias, em preto e vermelho.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="w"><a class="brand" href="#inicio"><img src="logo.jpg" alt=""><span>PRISMATEK<small>CORTES E DESIGN</small></span></a>
+<nav class="row"><a href="#inicio">Início</a><a href="#produtos">Produtos</a><a href="#contato">Contato</a></nav></div></header>
+<main class="w"><div id="home">
+ <section class="hero" id="inicio"><div><h1>PRISMATEK</h1><div class="sub">CORTES E DESIGN</div><p class="mut">Precisão milimétrica e qualidade em cortes a laser. Produzimos peças promocionais, lembranças finas e soluções sob medida para você!</p><div class="row"><a class="btn pri" href="#produtos">Ver produtos</a><a class="btn" href="#contato">Fale conosco</a></div></div><div class="logo"><img src="logo.jpg" alt="Logo PRISMATEK"></div></section>
+ <section id="produtos"><div class="center"><h2>Nossos produtos</h2><p class="mut">Peças únicas e personalizadas, cortadas a laser com precisão e acabamento premium.</p></div>
+  <div class="row chips" id="chips"></div>
+  <div class="center" style="padding:0"><input id="q" type="search" placeholder="Buscar por produto ou material" aria-label="Buscar" style="width:min(340px,100%)">
+  <details><summary class="mut">Mais filtros</summary><div class="f"><label>Preço até (R$)<input id="fp" type="number"></label><label>Tempo de máquina até (min)<input id="ft" type="number"></label><label>Maior lado até (cm)<input id="fs" type="number"></label></div></details></div>
+  <p class="mut" id="count" style="text-align:center">Carregando…</p><div class="g" id="grid"></div></section>
+ <section id="contato" class="box center"><h2>Entre em contato</h2><p class="mut">Tem alguma dúvida ou quer fazer um pedido personalizado? Fale conosco!</p><div class="row chips" id="social"></div></section>
+</div>
+<div id="detail" hidden></div>
+</main><dialog id="lb"></dialog><footer>PRISMATEK Cortes e Design</footer><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script src="config.js"></script><script src="store.js"></script><script src="app.js"></script></body></html>
